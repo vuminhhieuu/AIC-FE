@@ -1,0 +1,7 @@
+node_modules/
+dist/
+public/images/
+src/assets/media-info/
+src/assets/media-info-b2/
+public/map-keyframes/
+public/map-keyframes-b2/
